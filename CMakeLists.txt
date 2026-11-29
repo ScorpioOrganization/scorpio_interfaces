@@ -22,6 +22,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/FollowerState.msg"
   "msg/MapperState.msg"
   "msg/AutonomyPathPlannerState.msg"
+  "msg/PathPlannerResult.msg"
   "msg/SafetyMonitorState.msg"
   "msg/CanFrame.msg"
   "msg/CbEffortLimits.msg"
