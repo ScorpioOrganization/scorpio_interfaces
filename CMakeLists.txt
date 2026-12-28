@@ -89,6 +89,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/RamanFindBestMatch.srv"
   "srv/RamanSetSettings.srv"
   "srv/RcClassificationControl.srv"
+  "srv/SavePoint.srv"
   "srv/SetStringPair.srv"
   "srv/StringToString.srv"
   "srv/ZedToPoint.srv"

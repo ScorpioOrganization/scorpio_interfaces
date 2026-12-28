@@ -1,0 +1,8 @@
+# Request
+string name
+float32 u
+float32 v
+---
+# Response
+bool success
+geometry_msgs/PointStamped position
