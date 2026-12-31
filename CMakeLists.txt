@@ -32,7 +32,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/CbScienceData.msg"
   "msg/CbScienceData2.msg"
   "msg/CbScienceData3.msg"
-  "msg/CheckpointState.msg"
+  "msg/CheckpointStatus.msg"
   "msg/DetectedObject.msg"
   "msg/DetectedObjectArray.msg"
   "msg/ErrWarn.msg"
